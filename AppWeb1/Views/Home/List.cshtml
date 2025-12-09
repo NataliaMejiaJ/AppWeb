@@ -1,0 +1,11 @@
+﻿@model List<ProductModel>;
+
+@foreach (ProductModel product in Model)
+{
+	<div>
+		ID: @product.Id <br />
+		Nombre: @product.Name <br />
+		Precio: @product.Price <br />
+	</div>
+	<hr />
+}

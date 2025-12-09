@@ -1,0 +1,58 @@
+﻿@model ProductModel;
+
+@{
+    ViewData["Title"] = "Insert";
+}
+
+<form method="post" asp-controller="Home" asp-action="Insert">
+    <h2>Añadir nuevo producto</h2>
+    <br />
+
+    <div class="form-group">
+        <label asp-for="@this.Model.Name">Nombre:</label>
+        <input type="text" class="form-control" asp-for="@this.Model.Name"  />
+        <span asp-validation-for="@this.Model.Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="@this.Model.Price">Precio:</label>
+        <input type="text" class="form-control" asp-for="@this.Model.Price"  />
+        <span asp-validation-for="@this.Model.Price" class="text-danger"></span>
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-purple">Añadir producto</button>
+</form>
+
+
+
+<style>
+    h2 {
+        color: mediumpurple;
+        font-family: Candara;
+    }
+    .form-group {
+        margin-bottom: 15px;
+    }
+    /* Clase personalizada basada en Bootstrap */
+    .btn-purple {
+        background-color: mediumpurple;
+        border-color: mediumpurple;
+        color: white;
+        font-family: Candara;
+    }
+
+    .btn-purple:hover {
+            background-color: rebeccapurple; /* al pasar el ratón */
+            border-color: rebeccapurple;
+            color: white;
+     }
+
+     .btn-purple:active,
+     .btn-purple:focus {
+            background-color: indigo; /* al presionar */
+            border-color: indigo;
+            color: white;
+            box-shadow: none; /* opcional, quita el glow azul de Bootstrap */
+     }
+</style>
